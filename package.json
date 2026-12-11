@@ -1,0 +1,51 @@
+{
+  "name": "au-ai-roi-estimator",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and ES module for conservative Australian AUD AI automation ROI modelling, payback framing, and 6-point operational and Privacy Act 1988 readiness scoring.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "au-ai-roi-estimator": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "australia",
+    "ai",
+    "roi",
+    "automation",
+    "readiness",
+    "sme",
+    "privacy-act",
+    "aud",
+    "cli"
+  ],
+  "author": "The AI Consultancy Australia <https://theaiconsultancy.com.au/>",
+  "license": "MIT",
+  "homepage": "https://theaiconsultancy.com.au/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/au-ai-roi-estimator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/au-ai-roi-estimator/issues"
+  }
+}
